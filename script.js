@@ -1,5 +1,5 @@
 // ----- Customize this -----
-const NAME = "Seb Oldman"; // ← replace with your name
+const NAME = "Sebastian Oldman"; // ← replace with your name
 
 // ----- Type-in animation with reduced-motion support -----
 (function () {
